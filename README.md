@@ -1,11 +1,10 @@
-
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B12,50:111827,100:080B12&height=220&section=header&text=FREDRICK%20ONYANGO&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%2F%20TECHNOLOGY%20ENTREPRENEUR&descSize=14&descColor=8BE9FD&descAlignY=60" width="100%" />
 
 <br/>
 
-### Engineering systems. Building products. Advancing possibilities.
+ Engineering systems. Building products. Advancing possibilities.
 
 <p>
   <a href="https://fredrickonyango.vercel.app">
