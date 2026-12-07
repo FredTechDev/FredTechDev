@@ -30,31 +30,6 @@
 
 </div>
 
----
-
-## `01 / ENGINEERING IDENTITY`
-
-I am **Fredrick Onyango**, a Software Engineer, Technology Entrepreneur and third-year Information Technology student at **Masinde Muliro University of Science and Technology (MMUST), Kenya**, targeting graduation in 2028.
-
-My work sits at the intersection of:
-
-- Software Engineering and System Architecture.
-- Backend and Distributed Application Development.
-- Technology Entrepreneurship and Product Innovation.
-- Artificial Intelligence and Applied Research.
-- Data Engineering and Intelligent Systems.
-- Educational Technology and Digital Transformation.
-
-I design and develop software solutions that address practical problems, from business automation and digital learning platforms to backend infrastructure and emerging intelligent applications.
-
-Through **Synbree**, I contribute to building technology products and engineering solutions for businesses, institutions and individuals.
-
-My approach is grounded in understanding the problem, designing the system, engineering the solution, validating its behaviour and continuously improving its execution.
-
-> I am interested in more than making software work. I am interested in understanding how systems should work, why they work, and how to engineer them better.
-
----
-
 ## `02 / ENGINEERING CONSOLE`
 
 <div align="center">
@@ -181,88 +156,6 @@ ORDER BY created_at DESC;
 <a href="https://synbree.vercel.app/">
 <img src="https://img.shields.io/badge/SYNBREE-111827?style=for-the-badge&logo=vercel&logoColor=8BE9FD"/>
 </a>
-
-**Ideas. Software. Next.**
-
-Synbree is a Kenyan software engineering and digital innovation venture co-founded by Fredrick Onyango and Michael Onyango.
-
-Its focus is on engineering software products, backend systems, digital platforms and technology solutions for businesses, institutions and individuals.
-
-Core areas include:
-
-- Software and application engineering.
-- Backend systems, APIs and database architecture.
-- Business process automation.
-- Cloud infrastructure and digital systems.
-- Educational technology.
-- Connectivity and network access solutions.
-- Applied research and technology innovation.
-
-**Building Beyond Imagination.**
-
-### BREE LABS BY SYNBREE
-
-<sub>Research & Innovation Division</sub>
-
-**Exploring the boundaries of intelligent systems and applied research.**
-
-BreeLabs is the research and innovation division of Synbree, established to explore meaningful technological problems through structured investigation, experimentation and engineering.
-
-Its research interests include:
-
-- Artificial Intelligence and intelligent agents.
-- Educational simulation and computational learning.
-- Human cognition and learning behaviour.
-- Multi-agent systems.
-- Data-driven modelling.
-- Applied technology research.
-
-#### Flagship research programme: BreeLabs EduSim
-
-**Educational Simulation & Intelligent Learning Systems**
-
-BreeLabs EduSim explores the design of computational environments capable of simulating diverse classroom scenarios through interacting synthetic learner agents.
-
-The research investigates:
-
-- Synthetic learner modelling.
-- Multi-agent classroom simulations.
-- Different learning behaviours and cognitive profiles.
-- Misconceptions and knowledge acquisition.
-- Instructional strategies and their simulated effects.
-- Teacher-facing experimentation and scenario analysis.
-- Empirical calibration and research validation.
-
-The long-term research direction is to explore how computational simulations can support educational research, instructional experimentation and better-informed teaching decisions.
-
-*EduSim is a research programme. Its simulated learners are computational models, not real children, and simulation outputs are not automatically evidence of actual educational outcomes.*
-
-### SYNBREE AQUACULTURE
-
-<sub>Emerging Sector Innovation & Research Initiative</sub>
-
-**Engineering solutions around aquaculture value-chain realities.**
-
-Synbree Aquaculture explores technology opportunities within the aquaculture ecosystem, with an initial focus on understanding operational challenges affecting farmers, suppliers and other value-chain participants.
-
-The initiative is informed by local aquaculture realities and an interest in developing practical, accessible digital infrastructure.
-
-Initial areas of investigation:
-
-- Aquaculture procurement workflows.
-- Farmer and supplier coordination.
-- Feed and input sourcing.
-- Value-chain information management.
-- Digital transaction and operational records.
-- Data-driven aquaculture decision support.
-
-**Initial engineering direction:**
-
-- Modular backend architecture.
-- PostgreSQL relational database.
-- Procurement-first workflow.
-- Multi-account system design.
-- Domain-driven and maintainable application structure.
 
 *This is an emerging research and product-development initiative. Field validation and implementation remain part of its development journey.*
 
