@@ -1,43 +1,3 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B12,50:111827,100:080B12&height=220&section=header&text=FREDRICK%20ONYANGO&fontSize=43&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%2F%20TECHNOLOGY%20ENTREPRENEUR&descSize=14&descColor=8BE9FD&descAlignY=60" width="100%" />
-
-<br/>
-
- Engineering systems. Building products. Advancing possibilities.
-
-<p>
-  <a href="https://fredrickonyango.vercel.app">
-    <img src="https://img.shields.io/badge/PORTFOLIO-FFFFFF?style=flat-square&logo=googlechrome&logoColor=111827"/>
-  </a>
-  <a href="https://github.com/FredTechDev">
-    <img src="https://img.shields.io/badge/GITHUB-161B22?style=flat-square&logo=github&logoColor=FFFFFF"/>
-  </a>
-  <a href="https://synbree.vercel.app/">
-    <img src="https://img.shields.io/badge/SYNBREE-111827?style=flat-square&logo=vercel&logoColor=8BE9FD"/>
-  </a>
-  <a href="mailto:onyangofred1005@gmail.com">
-    <img src="https://img.shields.io/badge/CONTACT-111827?style=flat-square&logo=gmail&logoColor=EA4335"/>
-  </a>
-</p>
-
-<br/>
-
-<img src="https://img.shields.io/badge/ROLE-Software%20Engineer-8BE9FD?style=flat-square&labelColor=111827"/>
-<img src="https://img.shields.io/badge/VENTURE-Technology%20Entrepreneur-8BE9FD?style=flat-square&labelColor=111827"/>
-<img src="https://img.shields.io/badge/FOCUS-System%20Architecture-8BE9FD?style=flat-square&labelColor=111827"/>
-<img src="https://img.shields.io/badge/EDUCATION-MMUST-8BE9FD?style=flat-square&labelColor=111827"/>
-
-</div>
-
-## `02 / ENGINEERING CONSOLE`
-
-<div align="center">
-
-**A LOOK INTO MY ENGINEERING ENVIRONMENT**
-
-</div>
-
 <details open>
 <summary><b>Python / Engineering Mindset</b></summary>
 
@@ -246,79 +206,6 @@ My technical interests and working environment span multiple engineering discipl
 <p>
 <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,kubernetes,aws,git,github,vscode,postman,figma&theme=dark"/>
 </p>
-
-### Engineering Disciplines
-
-| DOMAIN | FOCUS |
-|:---|:---|
-| Software Engineering | Application development, design patterns and software quality |
-| Backend Engineering | APIs, business logic, services and access control |
-| System Architecture | Modular design, DDD and Hexagonal Architecture |
-| Database Engineering | Relational modelling, SQL and optimization |
-| AI Engineering | Intelligent applications and machine learning |
-| Data Engineering | Data processing, analytics and information systems |
-| Cloud & DevOps | Containers, infrastructure and deployment |
-| Mobile Engineering | Cross-platform application development |
-| Research Engineering | Computational modelling, simulation and experimentation |
-
----
-
-## `05 / ENGINEERING PRINCIPLES`
-
-I approach engineering with an emphasis on sound technical decisions and long-term maintainability.
-
-**01 — Problem before technology**
-
-Understand requirements, users and constraints before choosing a technology stack.
-
-**02 — Architecture before complexity**
-
-Establish clear responsibilities, boundaries and system structure.
-
-**03 — Maintainability before shortcuts**
-
-Build solutions that can be understood, tested, extended and maintained.
-
-**04 — Security by design**
-
-Treat authentication, access control, validation and data protection as core engineering concerns.
-
-**05 — Evidence before assumptions**
-
-Validate technical decisions through testing, experimentation and reliable evidence.
-
-**06 — Documentation as engineering**
-
-A system should be understandable beyond the person who initially built it.
-
-**07 — Execution over noise**
-
-Prioritize functional products, measurable progress and continuous improvement.
-
----
-
-## `06 / CURRENT DEVELOPMENT FOCUS`
-
-My current development priorities are centred on strengthening engineering depth while exploring new technological possibilities.
-
-| AREA | DIRECTION |
-|:---|:---|
-| Go | Backend engineering and service development |
-| PostgreSQL | Relational database architecture and optimization |
-| System Design | DDD, Hexagonal Architecture and modular systems |
-| AI / ML | Intelligent applications and applied machine learning |
-| Multi-Agent Systems | Agent behaviour, interaction and simulation |
-| Research Engineering | Educational simulation and computational modelling |
-| Cloud Engineering | Infrastructure, containers and deployment |
-| Data Science | Analytical thinking and data-driven applications |
-| Software Education | Programming instruction and technical mentorship |
-
-I am particularly interested in connecting theoretical understanding with practical engineering.
-
----
-
-## `07 / OPEN SOURCE & DEVELOPMENT ACTIVITY`
-
 <div align="center">
 
 <img src="https://github-readme-stats.vercel.app/api?username=FredTechDev&show_icons=true&hide_border=true&theme=transparent&title_color=8BE9FD&text_color=C9D1D9&icon_color=8BE9FD&rank_icon=github" width="49%"/>
@@ -328,45 +215,6 @@ I am particularly interested in connecting theoretical understanding with practi
 <br/>
 
 <img src="https://streak-stats.demolab.com?user=FredTechDev&theme=transparent&hide_border=true&ring=8BE9FD&fire=8BE9FD&currStreakLabel=8BE9FD" width="75%"/>
-
-</div>
-
----
-
-## `08 / BEYOND THE CODE`
-
-Technology is not simply about writing instructions for machines.
-
-It is about understanding human problems, designing better processes and creating systems that make meaningful work possible.
-
-My broader interests include:
-
-- African technology ecosystems and digital transformation.
-- Educational technology and accessible programming education.
-- Human cognition, learning and intelligent systems.
-- Entrepreneurship and technology product development.
-- Applied research and computational experimentation.
-- Software architecture and engineering excellence.
-- Building technology with practical social and economic relevance.
-
-I believe engineering ability grows through curiosity, discipline, collaboration, critical thinking and consistent execution.
-
----
-
-## `09 / PROFESSIONAL CONNECTIONS`
-
-Have a technical challenge, a product idea, an engineering opportunity or a meaningful collaboration in mind?
-
-I am open to conversations around:
-
-- Software engineering and backend development.
-- System architecture and technical consulting.
-- AI, machine learning and applied research.
-- Educational technology and simulation research.
-- Technology entrepreneurship and product development.
-- Open-source collaboration.
-
-<div align="center">
 
 <a href="https://fredrickonyango.vercel.app">
 <img src="https://img.shields.io/badge/PORTFOLIO-FFFFFF?style=for-the-badge&logo=googlechrome&logoColor=111827"/>
