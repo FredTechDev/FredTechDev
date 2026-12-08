@@ -104,53 +104,6 @@ ORDER BY created_at DESC;
 ```
 
 </details>
-
----
-
-## `03 / VENTURES & TECHNOLOGY INITIATIVES`
-
-**Building technology. Exploring difficult problems. Engineering practical solutions.**
-
-### SYNBREE
-
-<a href="https://synbree.vercel.app/">
-<img src="https://img.shields.io/badge/SYNBREE-111827?style=for-the-badge&logo=vercel&logoColor=8BE9FD"/>
-</a>
-
-*This is an emerging research and product-development initiative. Field validation and implementation remain part of its development journey.*
-
-### SELECTED PRODUCTS & PRODUCT INITIATIVES
-
-| PRODUCT | ENGINEERING DOMAIN |
-|:---|:---|
-| **Apex-Rental** | Property and rental management, tenant operations and automation. |
-| **Kilele Archade** | CBC-focused digital learning, intelligent tutoring and educational technology. |
-| **Zoomenet** | Captive portal and network access management for internet service providers. |
-| **Naoja Retail Shop** | Retail management and digital commerce modernization. |
-
-### KILELE ARCHade
-
-<a href="https://kilelearchade.co.ke/">
-<img src="https://img.shields.io/badge/EXPLORE-KILELE%20ARCHADE-111827?style=flat-square&logo=googlechrome&logoColor=8BE9FD"/>
-</a>
-
-**Technology-enabled learning experiences.**
-
-Kilele Archade is an educational technology and learning-delivery initiative focused on improving learning experiences through digital tools, structured educational content and intelligent learning support.
-
-Its areas of interest include:
-
-- Competency-Based Curriculum learning support.
-- Interactive educational content.
-- Digital assessments and quizzes.
-- AI-assisted tutoring.
-- Teacher and learner experiences.
-- Accessible programming education.
-
-Kilele Archade remains a distinct learning initiative, with potential opportunities to benefit from research and innovation emerging from BreeLabs EduSim.
-
----
-
 ## `04 / TECHNICAL CAPABILITIES`
 
 My technical interests and working environment span multiple engineering disciplines.
@@ -172,17 +125,6 @@ My technical interests and working environment span multiple engineering discipl
 <p>
 <img src="https://skillicons.dev/icons?i=go,nodejs,express,spring,django,fastapi&theme=dark"/>
 </p>
-
-**Backend engineering focus:**
-
-- Go — backend services and API development.
-- Java / Spring Boot — structured enterprise application development.
-- Node.js / Express — API and application development.
-- Python / Django / FastAPI — backend applications and intelligent systems.
-- REST API design and integration.
-- Authentication and authorization.
-- Modular architecture and maintainable services.
-
 ### Mobile Development
 
 <p>
@@ -233,15 +175,3 @@ My technical interests and working environment span multiple engineering discipl
 </a>
 
 <br/><br/>
-
-**FREDRICK ONYANGO**
-
-Software Engineer · Technology Entrepreneur · Systems Builder
-
-*Observe. Design. Engineer. Execute.*
-
-<sub>Building beyond imagination — one system at a time.</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080B12,50:111827,100:080B12&height=90&section=footer" width="100%"/>
-
-</div>
