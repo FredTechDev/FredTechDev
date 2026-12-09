@@ -104,7 +104,6 @@ ORDER BY created_at DESC;
 ```
 
 </details>
-## `04 / TECHNICAL CAPABILITIES`
 
 My technical interests and working environment span multiple engineering disciplines.
 
