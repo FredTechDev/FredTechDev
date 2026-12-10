@@ -172,5 +172,3 @@ My technical interests and working environment span multiple engineering discipl
 <a href="mailto:onyangofred1005@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-111827?style=for-the-badge&logo=gmail&logoColor=EA4335"/>
 </a>
-
-<br/><br/>
