@@ -1,6 +1,5 @@
 <details open>
 <summary><b>Python / Engineering Mindset</b></summary>
-
 ```python
 class EngineeringMindset:
 
